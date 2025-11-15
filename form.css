@@ -1,0 +1,66 @@
+.application-form {
+  margin-top: 2rem;
+  max-width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  font-size: 1rem;
+  z-index: 999;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.form-group {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.application-form label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.05em;
+}
+
+.application-form input,
+.application-form select,
+.application-form textarea {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #1a1a1a;
+  color: #e7e7e7;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.application-form input:focus,
+.application-form select:focus,
+.application-form textarea:focus {
+  box-shadow: 0 0 5px #7f42a7;
+}
+
+.application-form textarea {
+  resize: vertical;
+}
+
+.application-form button {
+  align-self: flex-start;
+  margin-top: 1rem;
+}
+.robot-3d {
+  position: absolute;
+  top: 10%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  pointer-events: none;
+  z-index: 0;
+}

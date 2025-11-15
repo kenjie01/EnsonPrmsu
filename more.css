@@ -1,0 +1,146 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body { 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, 
+               Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: black; 
+  color: #e7e7e7; 
+  min-height: 100vh; 
+  line-height: 1.6; 
+}
+
+/* Navigation */
+nav { 
+  background: #5300a0; 
+  padding: 1rem; 
+  position: sticky; 
+  top: 0; 
+  z-index: 1000; 
+}
+nav ul { 
+  display: flex; 
+  justify-content: center; 
+  list-style: none; 
+}
+nav li { margin: 0 1rem; }
+nav a { 
+  color: #e7e7e7; 
+  text-decoration: none; 
+  font-weight: bold; 
+  transition: color 0.3s; 
+}
+nav a:hover { color: #a86cf5; }
+
+/* Hero Banner */
+.hero { 
+  background: linear-gradient(135deg, #5300a0, #7f42a7); 
+  color: white; 
+  text-align: center; 
+  padding: 3rem 1rem; 
+}
+.hero h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+.hero p { font-size: 1.2rem; }
+
+/* Sections */
+section { 
+  padding: 2rem; 
+  max-width: 900px; 
+  margin: auto; 
+}
+.intro h2, .benefits h2, .jobs h2, .stats h2, .testimonials h2 { 
+  color: #a86cf5; 
+  margin-bottom: 1rem; 
+  text-shadow: 0 0 10px rgba(128, 128, 128, 0.418);
+}
+
+/* Benefits */
+.benefits ul { list-style: none; padding-left: 0; }
+.benefits li { 
+  background: #1a1a1a; 
+  margin: 0.5rem 0; 
+  padding: 0.8rem 1rem; 
+  border-radius: 8px; 
+  box-shadow: 0 0 10px rgba(255,255,255,0.1); 
+}
+
+/* Stats */
+.stats-grid { 
+  display: flex; 
+  justify-content: space-around; 
+  margin-top: 1rem; 
+  flex-wrap: wrap; 
+}
+.stat-card { 
+  background: #1a1a1a; 
+  padding: 1.5rem; 
+  border-radius: 10px; 
+  box-shadow: 0 0 10px rgba(255,255,255,0.1); 
+  text-align: center; 
+  margin: 0.5rem; 
+  flex: 1; 
+}
+.stat-card h3 { 
+  color: #9329d1; 
+  font-size: 2rem; 
+}
+
+/* Jobs */
+.job-list { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 1.5rem; 
+}
+.job-card { 
+  background: #1a1a1a; 
+  padding: 1.5rem; 
+  border-radius: 10px; 
+  box-shadow: 0 0 10px rgba(255,255,255,0.1); 
+  transition: transform 0.3s ease; 
+}
+.job-card:hover { transform: translateY(-5px); }
+.job-card h3 { 
+  color: #000000; 
+  margin-bottom: 0.5rem; 
+}
+
+/* Testimonials */
+.testimonials { 
+  background: #111; 
+  padding: 2rem; 
+  border-radius: 10px; 
+  margin-top: 2rem; 
+  text-align: center; 
+}
+.testimonials blockquote { 
+  margin: 1rem 0; 
+  font-style: italic; 
+  color: #ccc; 
+}
+
+/* Footer */
+footer { 
+  background: #9662c7; 
+  color: white; 
+  text-align: center; 
+  padding: 2rem; 
+  margin-top: 2rem; 
+}
+.btn-enroll { 
+  display: inline-block; 
+  margin-top: 1rem; 
+  background: #e7e7e7; 
+  color: black; 
+  padding: 0.8rem 2rem; 
+  border-radius: 50px; 
+  text-decoration: none; 
+  font-weight: bold; 
+  transition: background 0.3s, color 0.3s; 
+}
+.btn-enroll:hover { 
+  background: #a86cf5; 
+  color: white; 
+}
